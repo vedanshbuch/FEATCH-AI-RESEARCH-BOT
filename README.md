@@ -1,4 +1,4 @@
-# 🚀 MOSDAC Research Bot
+# 🚀 FEATCH - Research Bot
 
 ## Intelligent Retrieval-Augmented Generation (RAG) Agent for Geospatial Data
 
