@@ -1,0 +1,16 @@
+Flask
+python-dotenv
+pydantic
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+faiss-cpu
+sentence-transformers
+requests
+beautifulsoup4
+pandas
+lxml
+pypdf
+python-docx
+spacy
